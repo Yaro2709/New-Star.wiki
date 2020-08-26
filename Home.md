@@ -3,6 +3,8 @@ Our project is based on the 2Moons engine version 1.8. 2Moons is based on the XG
 
 ## Detailed project structure
 * **cache** - cached template/smartyfiles
+* * **sessions**
+* * **templates**
 * **chat** - the good old ajaxchat
 * **includes** - nearly all php stuff in here
 * * **backups** - here the mysql backups are stored as zips
@@ -30,7 +32,11 @@ Our project is based on the 2Moons engine version 1.8. 2Moons is based on the XG
 * * * **adm** - admin pages php files
 * * * **game** - game pages php files  
 * * * **login** - login pages php files
+* * **subclasses**
+* * **vars**
 * **install**
+* * **migrations**
+* * **posters**
 * **language** - language arrays
 * * **en** - language array $LNG is defined here
 * * * **templates** - here are some texts for mailer and so on
@@ -41,6 +47,7 @@ Our project is based on the 2Moons engine version 1.8. 2Moons is based on the XG
 * * **game**
 * * **l18n** - time date scripts
 * * **login**
+* **sound**
 * **styles** - templates HTML, CSS, IMAGES
 * * **resource**
 * * * **css**
