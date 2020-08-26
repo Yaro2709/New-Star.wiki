@@ -5,43 +5,43 @@ Our project is based on the 2Moons engine version 1.8. 2Moons is based on the XG
 * **cache** - cached template/smartyfiles
 * **chat** - the good old ajaxchat
 * **includes** - nearly all php stuff in here
-* * **backups**
-* * **classes**
+* * **backups** - here the mysql backups are stored as zips
+* * **classes** - classes wich can be included, for different functions.
 * * * **cache**
 * * * * **builder**
 * * * * **resource**
-* * * **cronjob**
+* * * **cronjob** - files called in intervals.
 * * * **extauth**
-* * * **missions**
-* * * * **functions**
-* * **libs**
+* * * **missions** - classes of the missions.
+* * * * **functions** - battle calcualtions, report-generator.
+* * **libs** - liberies use.
 * * * **facebook**
 * * * **ftp**
 * * * **OpenID**
 * * * **Parsedown**
 * * * **phpmailer**
 * * * **reCAPTCHA**
-* * * **Smarty**
+* * * **Smarty** - templatesystem.
 * * * **tdcron**
 * * * **teamspeak**
 * * * **wcf**
-* * * **zip**
-* * **pages**
-* * * **adm**
-* * * **game**
-* * * **login**
+* * * **zip** - class for making zips, for db backups.
+* * **pages** - php-classes of all sites, they provide the informations, wich are used in the template files. They also call the templatefiles (smarty).
+* * * **adm** - admin pages php files
+* * * **game** - game pages php files  
+* * * **login** - login pages php files
 * **install**
-* **language**
-* * **en**
-* * * **templates**
+* **language** - language arrays
+* * **en** - language array $LNG is defined here
+* * * **templates** - here are some texts for mailer and so on
 * **licenses**
-* **scripts**
+* **scripts** - javascript wich is loaded in the browser
 * * **admin**
 * * **base**
 * * **game**
-* * **l18n**
+* * **l18n** - time date scripts
 * * **login**
-* **styles**
+* **styles** - templates HTML, CSS, IMAGES
 * * **resource**
 * * * **css**
 * * * * **admin**
@@ -62,7 +62,7 @@ Our project is based on the 2Moons engine version 1.8. 2Moons is based on the XG
 * * * **install**
 * * * **login**
 * * **theme**
-* * * **gow**
+* * * **gow** - skin resources(CSS, IMAGES)
 * * * * **gebaeude**
 * * * * * **bonus**
 * * * * * **race**
